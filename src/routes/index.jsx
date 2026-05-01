@@ -27,4 +27,6 @@ export const router = createBrowserRouter([
   { path: "/Register", element: <Register /> },
   { path: "/Login", element: <Login /> },
   { path: "/BokingKonseling", element: <BookingKonseling /> },
-])
+],
+  { basename: "/keswa", }
+)

@@ -54,7 +54,7 @@ export default function Home() {
                 <button className="w-full text-left px-4 py-2 text-sm hover:bg-green-50">
                   Pengaturan
                 </button>
-                <a href="/Login">
+                <a href="/keswa/Login">
                   <button className="w-full text-left px-4 py-2 text-sm hover:bg-red-50 text-red-600">
                     Keluar
                   </button>
