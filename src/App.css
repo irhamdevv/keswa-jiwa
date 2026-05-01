@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.gm-ui-hover-effect,.gm-style-iw-chr{
+    display: none !important;
+}
